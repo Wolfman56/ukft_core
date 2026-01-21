@@ -33,12 +33,9 @@ temp/
 *.tmp
 
 # OS files
-.DS_Store
 Thumbs.db
 
 # Build outputs
-dist/
-build/
 out/
 target/
 
