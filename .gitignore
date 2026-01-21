@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Compiled files
+*.pyc
+__pycache__/
+*.class
+*.o
+*.so
+*.dll
+*.exe
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+out/
+target/
+
+# Package manager files
+package-lock.json
+yarn.lock
+Pipfile.lock
+
+# Test coverage
+coverage/
+.coverage
+htmlcov/
+*.cover
+
+# Environment files
+.env
+.env.local
